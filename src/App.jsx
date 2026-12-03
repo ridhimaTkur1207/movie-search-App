@@ -41,7 +41,7 @@ const Home = () => {
 
   return (
     <div className="container">
-      <h1>CineScope</h1>
+      <h1>Movie Search App</h1>
 
       <form onSubmit={searchMovie}>
         <input
